@@ -5,14 +5,18 @@
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node src/app.js",
     "dev": "nodemon src/app.js",
-    "start:dev": "echo 'Hola mundo desde dev'"
+    "start:dev": "echo 'Hola mundo desde dev'",
+    "build": "rimraf ./dist && tsc",
+    "start": "npm run build && node dist/app.js"
   },
   "author": "Matías Jordán",
   "license": "ISC",
   "devDependencies": {
-    "nodemon": "^3.1.10"
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.1.10",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.9.2"
   },
   "dependencies": {
     "axios": "^1.11.0",

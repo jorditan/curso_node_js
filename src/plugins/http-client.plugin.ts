@@ -1,14 +1,12 @@
-const axios = require('axios');
+import axios from 'axios';
 
-const httpCplientPlugin = {
-  get: async(url) => {
+export const httpCplientPlugin = {
+  get: async(url: string) => {
     const {data} = await axios.get(url)
     return data
   },
 
-  
-
-  post: async(url, data) => {
+  post: async(url:string, data:any) => {
     const resp = await fetch(url, {
       method: 'POST',
       headers: {
@@ -19,7 +17,6 @@ const httpCplientPlugin = {
 }
 }
 
-module.exports = {httpCplientPlugin,};
 
 
 

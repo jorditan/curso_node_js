@@ -1,7 +1,4 @@
-// console.log(process.env); 
 
-
-const {USERDOMAIN,PROCESSOR_IDENTIFIER } = process.env
 
 // console.table({USERDOMAIN,PROCESSOR_IDENTIFIER});
 
